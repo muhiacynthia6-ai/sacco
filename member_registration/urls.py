@@ -24,4 +24,5 @@ urlpatterns = [
     path('member_details/', views.member_details, name='member_details'),
     path('member_list/', views.member_list, name='member_list'),
     path('profile/', views.profile, name='profile'),
+
 ]

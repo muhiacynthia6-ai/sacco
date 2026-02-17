@@ -1,99 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>About Us</title>
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="../../static/assets/styles/bootstrap-5.3.8-dist/css/bootstrap.css">
-
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-
-    <style>
-        body {
-            background-color: #f8f9fa;
-        }
-
-        /* Navbar */
-        .navbar {
-            padding: 15px 0;
-        }
-
-        /* Carousel Styling */
-        .carousel-container {
-            max-width: 900px;
-            margin: 40px auto;
-        }
-
-        .carousel-item img {
-            height: 450px;
-            object-fit: cover;
-            border-radius: 15px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-        }
-
-
-        .hero {
-            background: linear-gradient(135deg, #0d6efd, #6610f2);
-            color: white;
-            padding: 80px 0;
-            text-align: center;
-            margin-top: 40px;
-        }
-
-
-        .service-card {
-            transition: 0.3s ease;
-            border-radius: 15px;
-        }
-
-        .service-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-        }
-
-
-        footer {
-            margin-top: 60px;
-        }
-    </style>
-</head>
-
-<body>
-
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="#">Skyworth Sacco</a>
-
-    <button class="navbar-toggler" type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item">
-          <a class="nav-link active" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Services</a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
-
+{% extends 'base.html' %}
+{% block content %}
 
 <div class="carousel-container">
 <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
-
-
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleAutoplaying"
             data-bs-slide-to="0" class="active"></button>
@@ -102,45 +11,35 @@
     <button type="button" data-bs-target="#carouselExampleAutoplaying"
             data-bs-slide-to="2"></button>
   </div>
-
   <div class="carousel-inner">
-
     <div class="carousel-item active">
       <img src="../../static/assets/images/tama66-dashboard-3510327_1280.jpg"
            class="d-block w-100"
            alt="Dashboard">
     </div>
-
     <div class="carousel-item">
       <img src="../../static/assets/images/futuremoon-cars-8891625_1280.jpg"
            class="d-block w-100"
            alt="Car">
     </div>
-
     <div class="carousel-item">
       <img src="../../static/assets/images/charlie0111-rolls-royce-753315_1280.jpg"
            class="d-block w-100"
            alt="Luxury Car">
     </div>
-
   </div>
-
   <button class="carousel-control-prev" type="button"
           data-bs-target="#carouselExampleAutoplaying"
           data-bs-slide="prev">
     <span class="carousel-control-prev-icon"></span>
   </button>
-
   <button class="carousel-control-next" type="button"
           data-bs-target="#carouselExampleAutoplaying"
           data-bs-slide="next">
     <span class="carousel-control-next-icon"></span>
   </button>
-
 </div>
 </div>
-
-
 <section class="hero">
     <div class="container">
         <h1 class="display-4 fw-bold">Welcome to Skyworth Sacco</h1>
@@ -148,10 +47,7 @@
         <a href="#" class="btn btn-light btn-lg mt-3">Learn More</a>
     </div>
 </section>
-
-
 <div class="container py-5">
-
     <div class="row mb-5">
         <div class="col-md-6">
             <h2 class="fw-bold">Our History</h2>
@@ -160,7 +56,6 @@
                 Our focus is quality, customer satisfaction and innovation.
             </p>
         </div>
-
         <div class="col-md-6">
             <h2 class="fw-bold">Personal Information</h2>
             <p class="text-muted">
@@ -169,12 +64,8 @@
             </p>
         </div>
     </div>
-
-
     <h2 class="text-center fw-bold mb-4">Our Services</h2>
-
     <div class="row g-4">
-
         <div class="col-md-3">
             <div class="card service-card text-center p-3">
                 <div class="card-body">
@@ -184,7 +75,6 @@
                 </div>
             </div>
         </div>
-
         <div class="col-md-3">
             <div class="card service-card text-center p-3">
                 <div class="card-body">
@@ -204,7 +94,6 @@
                 </div>
             </div>
         </div>
-
         <div class="col-md-3">
             <div class="card service-card text-center p-3">
                 <div class="card-body">
@@ -214,18 +103,7 @@
                 </div>
             </div>
         </div>
-
     </div>
-
 </div>
 
-
-<footer class="bg-dark text-white text-center py-3">
-    <p class="mb-0">© 2026 Skyworth Sacco. All Rights Reserved.</p>
-</footer>
-
-
-<script src="../../static/assets/styles/bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
-
-</body>
-</html>
+{% endblock %}

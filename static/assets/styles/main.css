@@ -1,17 +1,16 @@
-h2.mainmenu{
-    color: white;
-    font-weight: bold;
-    font-size: 32px;
-    background-color:pink;
-    padding:20px;
-    border-radius:32px;
-}
-p{
-    color:black;
-    background-color: purple;
-    border-radius:10px;
-}
-.navbar{
+        h2.mainmenu{
+            color: white;
+            font-weight: bold;
+            font-size: 32px;
+            background-color:pink;
+            padding:20px;
+            border-radius:32px;
+        }
+        p{
+            color:black;
+            border-radius:10px;
+        }
+        .navbar{
             background-color: orchid;
             padding:15px 30px;
         }
@@ -26,15 +25,15 @@ p{
             color: black;
             text-decoration:none;
             font-family:Arial, sens-serif ;
-            font-size:30px ;
+            font-size:20px ;
         }
         .nav-link:hover{
-            background-color: black;
+            background-color: blue;
             color: white;
             border-radius: 10px;
             padding: 10px 10px;
         }
-.table{
+        .table{
             width: 100%;
             background-color: cadetblue;
             font-family:"DejaVu Sans" ;
@@ -50,7 +49,7 @@ p{
             font-family: Arial, sens-serif;
             color: deeppink;
         }
-h2.menu{
+        h2.menu{
              text-decoration: none;
             background-color: black;
             color: white;
@@ -58,7 +57,7 @@ h2.menu{
             margin-left: 20px;
         }
         body{
-             background-color:darkgrey;
+            background-color:darkgrey;
         font-size: 20px;
         font-family:Arial,sens-serif;
         padding: 40px;
@@ -70,18 +69,105 @@ h2.menu{
             color:black;
             border-radius: 20px;
         }
- iframe{
+
+        button{
+            background-color: black;
+            color: white;
+        }
+        button.hover{
+            background-color: #6f42c1;
+            color: black;
+        }
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar {
+            padding: 15px 0;
+        }
+        .carousel-container {
+            max-width: 900px;
+            margin: 40px auto;
+        }
+        .carousel-item img {
+            height: 450px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .hero {
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .service-card {
+            transition: 0.3s ease;
+            border-radius: 15px;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        footer {
+            margin-top: 60px;
+        }
+
+        .navbar {
+            padding: 15px 0;
+        }
+        .content-section {
+            margin-top: 50px;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 450px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .form-container {
+            background: mediumpurple;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .page-title {
+            text-align: center;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+        .iframe{
             width: 100%;
             display: block;
             margin: auto;
             border-radius:32px;
             padding: 20px 10px;
         }
-button{
-    background-color: black;
-    color: white;
-}
-button.hover{
-    background-color: #6f42c1;
-    color: black;
-}
+        .form-card {
+            max-width: 500px;
+            margin: 60px auto;
+            padding: 30px;
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .submit-btn {
+            transition: 0.3s ease;
+            font-weight: 600;
+        }
+        .submit-btn:hover {
+            transform: scale(1.05);
+            background-color: #198754
+        }
+        .back-btn {
+            background-color: #0d6efd;
+            border: none;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        .back-btn:hover {
+            background-color: #198754;
+            color: white;
+            transform: scale(1.08);
+        }

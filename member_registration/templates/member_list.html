@@ -1,68 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Member List</title>
-
-    <link rel="stylesheet" href="../../static/assets/styles/bootstrap-5.3.8-dist/css/bootstrap.css">
-
-    <style>
-        .back-btn {
-            background-color: #0d6efd;
-            border: none;
-            font-weight: 600;
-            letter-spacing: 1px;
-            transition: all 0.3s ease;
-        }
-
-        .back-btn:hover {
-            background-color: #198754;
-            color: white;
-            transform: scale(1.08);
-        }
-    </style>
-</head>
-<body>
-
-<nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
-  <div class="container-fluid">
-    <a class="navbar-brand fw-bold" href="#">Skyworth</a>
-
-    <button class="navbar-toggler" type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="navbarNav">
-
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item">
-          <a class="nav-link active" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Features</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Pricing</a>
-        </li>
-      </ul>
-
-
-      <form class="d-flex">
-        <input class="form-control me-2" type="search" placeholder="Search">
-        <button class="btn btn-success" type="submit">Search</button>
-      </form>
-
-    </div>
-  </div>
-</nav>
-
-
+{% extends 'base.html' %}
+{% block content %}
 <div class="container mt-5">
-
     <h2 class="text-center mb-4">Member List</h2>
-
     <div class="table-responsive">
         <table class="table table-striped table-hover table-bordered shadow">
             <thead class="table-dark">
@@ -73,7 +12,6 @@
                     <th>Email</th>
                 </tr>
             </thead>
-
             <tbody>
                 <tr>
                     <td>June Cynthia</td>
@@ -114,21 +52,10 @@
             </tbody>
         </table>
     </div>
-
-
     <div class="text-center mt-4">
         <a href="#" class="btn px-4 back-btn">BACK</a>
     </div>
-
 </div>
 
+{% endblock %}
 
-<footer class="bg-dark text-white text-center py-3 mt-5">
-    <p class="mb-0">© 2026 Skyworth Sacco. All Rights Reserved.</p>
-</footer>
-
-
-<script src="../../static/assets/styles/bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
-
-</body>
-</html>
